@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy # orm bridge b/w python to database
+python-dotenv
+pydantic[email]
+psycopg # postgresql
+psycopg2
+alembic #migration tool sqlalchemy

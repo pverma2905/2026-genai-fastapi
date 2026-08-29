@@ -1,0 +1,37 @@
+1.output parser?
+2.structured ouput?=>extract information from response like name enail in dict form
+3)what is stream in langchanin?->chunk
+
+4)what is rag?
+Make a application more smart and accurate
+->no hallucination
+->up to date information
+->private data access
+->cost Effective
+->better accuracy
+example
+dont pass the 1000 pages of document to llm to find the answer using rag will small data to find the answer
+
+5)llm?
+it generate the pre-trained data
+
+6)context window??
+how much data take input
+
+7)what is rag pipene?
+document/data loading -> split in to chunks -> vector embedding -> vector db
+
+8)similarity search?
+user ask a question and find into vector db find similar data and pass to llm and llm generate the final answer to user
+
+
+9)Loop Enginnering?
+the practice of designing autonomous systems that run AI coding agents in repeating, self-correcting cycles rather than manually prompting them step-by-step
+
+steps:-
+generate
+verify
+failure detect
+analyze
+fix
+verify again

@@ -1,0 +1,32 @@
+python-dotenv
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-openai
+
+# LangGraph
+langgraph
+
+# MCP
+mcp
+langchain-mcp-adapters
+
+# Document Processing
+python-docx
+
+# Vector Database
+chromadb
+
+# Embeddings
+sentence-transformers
+
+# RAG Evaluation
+ragas
+
+# Data Handling
+pandas
+
+# Async
+asyncio

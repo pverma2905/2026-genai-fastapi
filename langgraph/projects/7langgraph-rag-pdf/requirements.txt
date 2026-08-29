@@ -1,0 +1,9 @@
+pypdf
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langgraph
+pypdf
+python-dotenv

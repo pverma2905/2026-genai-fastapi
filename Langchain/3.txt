@@ -1,0 +1,14 @@
+Langchain :- its provide one code for less change in differnt llm
+it is used for creating agent
+it support two languages python and typescript
+
+
+langgraph:- multiagent/agentic ai for building
+
+langsmith: it help build, debug, test, and monitor LangChain or LangGraph applications.
+it  deploy my application on cloud
+LangSmith is for observability and quality: tracing, debugging, evaluation, monitoring, and improving your LLM applications.
+
+langserve:- 
+LangServe is used to deploy LangChain or LangGraph applications as REST APIs.
+LangServe is for deployment: turning LangChain/LangGraph chains or agents into HTTP APIs that frontend or other backend services can consume.

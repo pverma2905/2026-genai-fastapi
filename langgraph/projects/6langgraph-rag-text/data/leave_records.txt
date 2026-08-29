@@ -1,0 +1,31 @@
+Student Leave Management Records
+
+Student: Rahul Sharma
+Employee ID: EMP001
+Department: IT
+Total Leave: 20
+Casual Leave: 8
+Sick Leave: 6
+Earned Leave: 6
+Leave Taken: 10
+Leave Pending: 2
+
+Student: Priya Singh
+Employee ID: EMP002
+Department: HR
+Total Leave: 18
+Casual Leave: 7
+Sick Leave: 5
+Earned Leave: 6
+Leave Taken: 8
+Leave Pending: 1
+
+Student: Amit Kumar
+Employee ID: EMP003
+Department: Finance
+Total Leave: 24
+Casual Leave: 10
+Sick Leave: 8
+Earned Leave: 6
+Leave Taken: 12
+Leave Pending: 3

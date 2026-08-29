@@ -1,0 +1,24 @@
+1)Type of agentic ai framework??
+Langchain
+Langgraph
+crewai
+Phidata(Agno)
+
+
+2)what is meaning of ToolNode??
+Actual tool execute karta hai
+
+3)what is the meaning of tool _condition?
+Tool call hui hai ya nahi check karne wali condition
+
+4)add_conditional_edges()?
+Condition ke basis par routing karne ka mechanism
+e karta hai
+
+5)graph_builder.add_conditional_edges(
+    "chatbot",
+    tools_condition
+)??
+
+chatbot execute hone ke baad . chatbot ne tool use kiya hai ya nahi
+then route

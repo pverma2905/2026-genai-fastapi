@@ -1,0 +1,14 @@
+1)short term memory:-
+system can maitain the memory of only during a single conversation
+maintain context with in the same chat session 
+
+it forget when:
+=>a application restart
+=>conversation ends
+=>a new session start
+
+2)long term memory:-
+it store information for future interaction
+it does not forgetif the conversation ends
+
+checkpointer:-store the graph state every step/node automatically

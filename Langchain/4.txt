@@ -1,0 +1,8 @@
+component architecure:-
+1)models:- users ke question ke nased pe answeer geneate karna
+2)tools:- external capability
+3)agents:- based on question which tool we connect to models
+4)memory:- provide llm to previous history
+5)Retivers:- access an information from the document
+6)document processing:- loading a extra any data after loading generate embedding, vector embedding 
+7)vectors:- it store vector embedding/embedding

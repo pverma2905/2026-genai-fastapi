@@ -1,0 +1,15 @@
+genai:-genearte content text, image , videos
+
+ml:-according to history recommend add
+
+dl:- face recognization
+
+llm:- trained for huge amount of data   
+
+lim:-large image model
+ex:nano banana
+
+lvm:- large vision model
+genearate image , vedio
+
+lam:- large audio model

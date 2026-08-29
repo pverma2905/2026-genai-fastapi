@@ -1,0 +1,31 @@
+# --- Environment and Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python Virtual Environments ---
+env/
+venv/
+.venv/
+ENV/
+
+# --- LangChain & LangGraph Specifics ---
+.langgraph_api/
+.langgraph/
+.langgraph_studio/
+graph.png
+*.png
+*.jpg
+
+# --- Python Byte-compiled / Cache files ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,60 @@
+Session का काम डेटाबेस से connection मैनेज करना होता है — जैसे queries चलाना, डेटा insert या update करना, changes को commit करना, और गलती होने पर rollback करना। इससे हर request को अलग session मिलता है, और request पूरी होने के बाद session अपने आप बंद हो जाता है, जिससे connection leak नहीं होता और ऐप scalable रहती है। अगर आप अपनी डेटाबेस या session वाली फाइलें भी शेयर कर दें, तो मैं लाइन बाई लाइन समझा दूँगा कि हर लाइन का क्या मकसद है।
+
+create_engine डेटाबेस के लिए कनेक्शन ब्रिज़ बनाता है।
+
+sessionmaker हर रिक्वेस्ट के लिए नया सेशन बनाता है,
+
+sessionmaker हर बार नया डेटाबेस सेशन बनाता है (autocommit False, autoflush False, bind=engine), जिससे कंट्रोल आपके हाथ में रहता है।
+
+declarative_base सभी ORM मॉडलों की पैरेंट क्लास बनाता है।
+
+get_db() फ़ंक्शन उस सेशन को एंडपॉइंट तक पास करता है और रिक्वेस्ट खत्म होते ही उसे बंद कर देता है। इससे कनेक्शन लीक्स नहीं होते और स्केलेबिलिटी बेहतर रहती है। इंटरव्यू में अगर पूछें, तो बोल सकते हो: "Engine कनेक्शन मैनेज करता
+
+get_db() हर रिक्वेस्ट के लिए नया सेशन देता है और पूरा होने पर उसे बंद कर देता है।
+
+pip freeze:- to check the depandency is installed or not
+
+migration commmand:-
+alembic revision --autogenerate -m "initial migration"
+
+=>migration
+alembic upgrade head 
+alembic revision --autogenerate -m "Add address into employee table"
+alembic upgrade head
+
+=> one step back
+alembic downgrade -1  
+
+=>history
+alembic history
+
+alembic upgrade head
+
+
+flow of the application:-
+ 1)routes->controller->service->schema->models->database
+
+
+ department table add 
+
+ alembic revision --autogenerate -m "Add department table"
+
+ alembic upgrade head
+
+
+
+
+Loading:-
+1)lazy Loading
+two table user from n project
+n times query run
+2)eager Loading
+(i)joined Load(For less record is good)
+- it useful in many to one , one to one
+-it execute one query
+ex:-(db.query(user).options(joinedload(user.orders))).all()
+
+(ii)selecting load(for more record is best)
+-it run two query
+-it is useful in one to many , many to many
+ex:-(db.query(user).options(selectinload(user.orders)).all())

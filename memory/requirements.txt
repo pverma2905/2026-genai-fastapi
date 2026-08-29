@@ -1,0 +1,4 @@
+langchain_groq 
+langgraph
+python-dotenv
+langgraph-checkpoint-postgres

@@ -1,0 +1,5 @@
+langgraph-supervisor
+langchain-openai
+langchain-tavily
+langchain
+python-dotenv

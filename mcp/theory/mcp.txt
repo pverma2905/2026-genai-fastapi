@@ -1,0 +1,80 @@
+1)mcp?
+model context protocol
+
+2)model?
+model is the llm like chatgpt, claude
+it is brain of ai that generate answer, write code, solve problem
+
+3)context?
+information use ai to understand the problem and respond correctly
+information are conversation document, database, code
+example:
+you ask to chatgpt about qauntum physics the context includes your previous question about quantum physics or any document, refrence you chared
+
+4)protocol?
+In Mcp it is set of rules or standard language both AI (client) and tools/services(server) use to talk each other
+communication rules b/w ai and tools
+mcp use a format of json rpc
+
+5)why mcp is used?
+in many application ai usued but all are isolated or fragmented 
+this framnetation of ai resources is a major problem
+Github ai, slack ai, vscode ai, notion ai
+each ai see only own data
+ 
+6)context assembly the core challenge?? 
+using tool 5 function  2 llm 
+m*n = 10 integration
+
+
+
+7)mcp??
+client(chatgpt) connect to server or multiple server(Github, slick , calendar)
+=>if i want my chatbot to mcp compatible client
+install mcp clientsdk
+=>if i want my tools to mcp compatible server
+install mcp serversdk
+m+n
+
+
+message format=> JSON RPC
+
+type of mcp server:-
+
+1)local mcp server
+2)remote mcp server
+3)Custom mcp server
+
+8)local mcp server:-
+AI APP->MCP CLient->STDIO->MCP SERVER
+
+9)remote mcp server:-
+AI APP->MCP CLient->Streamable HTTP->MCP SERVER
+
+10)what is STDIO?
+
+
+11)what is Streamble HTTP?
+in remote server message tranfer from mcp client to mcp server
+
+Transport:-message travel b/w mcp client and mcp server
+common Transport:-
+1)STDIO
+2)Streamble HTTP
+
+12)common error codes?
+-32601=> method not found
+-32602=> invalid parameter
+-32700=> parse error(invalid json)
+-32000 -> -32099=> custom server-defined errors
+
+13)before mcp?
+api url change 
+api logic change
+diff connection code for each service
+change the function name
+
+14)mcp architecture ??
+1)mcp client=> send the request
+2)mcp host=>where we build the connection so vcode host
+3)mcp server => create backend side

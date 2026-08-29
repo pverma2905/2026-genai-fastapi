@@ -1,0 +1,38 @@
+llm:- it trained with huge amount of data
+
+how llm work?:-
+ex chatgpt
+llm based on input kuch content generate kar pate hain
+
+
+gpt:-generative pre-trained transformer
+
+transformer:- 
+special type ka neural network arrchitecture hai
+jo user ke text input ko nexl level tak samajh sakta hai
+and based on understanding and pretained data . kuch naya content or naya text generate karke de sakta hain
+and tranformed arrchitecture introduced in 2017 google 
+based on the input predict the next word
+
+
+token:-
+
+input:- who is the pm of india?
+llm break into chunks called tokens
+
+llm does not understand the token so each token assign a number
+
+for this nummber send to llm  it generate the number(answer)
+
+
+
+tokenization:-
+string convert to token is called tokenization
+
+
+context window:- how much data we can send to the llm model
+and how much data we can get from any llm model
+
+token limitation:-
+
+max token:-max token send and retrive price
