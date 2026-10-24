@@ -1,0 +1,8 @@
+psycopg
+fastapi
+pydantic-settings
+sqlalchemy
+psycopg2
+pyjwt
+pwdlib[argon2]
+fastapi-mail

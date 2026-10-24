@@ -58,3 +58,9 @@ ex:-(db.query(user).options(joinedload(user.orders))).all()
 -it run two query
 -it is useful in one to many , many to many
 ex:-(db.query(user).options(selectinload(user.orders)).all())
+
+
+# skill table
+alembic revision --autogenerate -m "Add Skill Table"
+alembic upgrade head
+

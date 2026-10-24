@@ -73,3 +73,23 @@ def delete_employee_service(
     db.commit()
 
     return employee
+
+
+def assign_employee_skills_service(db:Session,employee_id:int,skill_id:int):
+    employee = (db.query(Employee).filter(Employee.id == employee_id).first())
+
+    if not employee:
+        return None
+
+    skill = (db.query(Skill).filter(Skill.id == skill_id).first())
+
+    if not skill:
+        return None
+
+    if skill not in employee.skills:
+        employee.skills.append(skill)
+
+    db.commit()
+    db.refresh(employee)
+
+    return employee

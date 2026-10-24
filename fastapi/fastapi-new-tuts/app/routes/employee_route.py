@@ -5,7 +5,8 @@ from app.controllers.employee_controller import (
     get_employee_controller,
     create_employee_controller,
     update_employee_controller,
-    delete_employee_controller
+    delete_employee_controller,
+    assign_employee_skills
 )
 from app.schemas.employee_schema import (
     EmployeeRequest,
@@ -80,4 +81,16 @@ def delete_employee(
     return {
         "message": "Employee deleted successfully",
         "employee_id": employee_id
+    }
+
+
+@router.post("/{employee_id}/skills/{skill_id}")
+def assign_skill(employee_id: int,skill_id: int,db:Session=Depends(get_db)):
+    employee = assign_employee_skills(db,employee_id,skill_id)
+
+    if employee is None:
+        raise  HTTPException(status_code=404,detail="Employee or skill not found")
+
+    return {
+        "message":"Skill Assigned Successfully !",
     }
